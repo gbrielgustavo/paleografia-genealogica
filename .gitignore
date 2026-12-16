@@ -1,0 +1,19 @@
+# Chaves privadas (NUNCA subir para o GitHub)
+.env
+*.env
+.env.*
+!.env.example
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Documentos PDF privados e saídas geradas (mantendo apenas as pastas vazias com .gitkeep)
+*.pdf
+entrada/*
+!entrada/.gitkeep
+saida/*
+!saida/.gitkeep
+output*/
+benchmark_*/
